@@ -1,0 +1,7 @@
+id,name,co2_g_per_km,speed_kmh,max_km,route_profile,extra_minutes,source
+walk,Walking,0,5,3,foot,0,"EEA (2020): walking and cycling have close to zero emissions"
+bike,Bike,7,15,10,bike,0,"ITF/OECD (2020) Good to Go?, central estimate for a private bike (as cited in Advances in Transport Policy and Planning, Vol. 10, 2022)"
+ebike,E-bike,24,20,15,bike,0,"ITF/OECD (2020) Good to Go?, central estimate for a private e-bike (as cited in Advances in Transport Policy and Planning, Vol. 10, 2022)"
+escooter,E-scooter (shared),106,18,8,bike,3,"ITF/OECD (2020) Good to Go?, average for e-scooters (as cited in the study Sun-powered wheels, 2024)"
+bus,City bus,91,18,40,car,10,"ITF/OECD (2020) Good to Go?, bus (as cited in Advances in Transport Policy and Planning, Vol. 10, 2022)"
+car,Car,161,0,1000,car,0,"ITF/OECD (2020) Good to Go?, private car (as cited in the UCL report Emissions Savings Estimation of Shared E-Scooters)"
